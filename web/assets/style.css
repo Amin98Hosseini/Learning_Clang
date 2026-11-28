@@ -546,6 +546,30 @@ kbd {
 .muted { color: var(--muted); }
 .footer-inner a { color: var(--muted); }
 
+.footer-social { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.footer-social-label { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--muted); margin-right: 4px; }
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+.social-btn:hover { text-decoration: none; color: #fff; border-color: transparent; transform: translateY(-1px); }
+.footer-inner .social-btn { color: var(--text); }
+.footer-inner .social-btn:hover { color: #fff; }
+.social-btn svg { width: 17px; height: 17px; fill: currentColor; flex: none; }
+.social-btn.telegram:hover { background: #229ed9; }
+.social-btn.instagram:hover { background: linear-gradient(135deg, #f9ce34, #ee2a7b 55%, #6228d7); }
+
 /* ---------- Scrim ---------- */
 
 .scrim { position: fixed; inset: 0; background: rgba(8, 10, 16, .45); z-index: 45; }
